@@ -1,0 +1,17 @@
+﻿__pycache__/
+*.py[cod]
+venv/
+.venv/
+env/
+.streamlit/secrets.toml
+.env
+.env.*
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/

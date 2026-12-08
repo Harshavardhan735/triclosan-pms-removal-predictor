@@ -1,0 +1,12 @@
+{
+  "model": "Quadratic Polynomial Ridge Regression",
+  "n_experimental_runs": 30,
+  "validation": "Nested leave-one-out CV with inner 4-fold alpha selection",
+  "MAE_percentage_points": 1.7660048380105464,
+  "RMSE_percentage_points": 2.189762564424624,
+  "R2": 0.8475351316731663,
+  "final_alpha": 0.1,
+  "source": "Ebrahimi et al. (2025), Supplementary Table S4, actual response column only",
+  "source_doi": "https://doi.org/10.1016/j.eti.2025.104360",
+  "scope_warning": "Internal interpolation in one study; not external validation."
+}

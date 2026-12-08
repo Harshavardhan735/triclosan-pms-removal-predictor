@@ -1,0 +1,6 @@
+Column,Role,Meaning,Training_domain_or_unit
+pH,Input,Initial solution pH,3 to 11
+Catalyst_dose_g_L,Input,MIL-101(Fe)/GO composite catalyst dose,0.005 to 0.225 g/L
+Initial_TCS_ug_L,Input,Initial triclosan concentration,100 to 500 µg/L
+PMS_concentration_uM,Input,Peroxymonosulfate concentration,2 to 10 µM
+Actual_TCS_removal_pct,Target,Actual experimental TCS removal response,0 to 100%

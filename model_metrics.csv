@@ -1,0 +1,2 @@
+model,n_experimental_runs,validation,MAE_percentage_points,RMSE_percentage_points,R2,final_alpha,source,source_doi,scope_warning
+Quadratic Polynomial Ridge Regression,30,Nested leave-one-out CV with inner 4-fold alpha selection,1.7660048380105464,2.189762564424624,0.8475351316731663,0.1,"Ebrahimi et al. (2025), Supplementary Table S4, actual response column only",https://doi.org/10.1016/j.eti.2025.104360,Internal interpolation in one study; not external validation.
