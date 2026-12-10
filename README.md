@@ -1,6 +1,6 @@
 # Triclosan PMS Machine-Learning Predictor
 
-## Final project scope
+## Project scope
 Predict **parent-Triclosan removal efficiency (%) after 10 minutes** for the
 MIL-101(Fe)/graphene oxide activated peroxymonosulfate system (M(F)/GO/PMS)
 reported by Ebrahimi et al. (2025).
